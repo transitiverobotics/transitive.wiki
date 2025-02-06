@@ -4,7 +4,7 @@ Welcome to the Transitive wiki!
 
 Transitive has four different deployment modes, one for each cell of this 2x2:
 
-|    | source | self-hosted |
+|    | source (with `override.yaml`) | self-hosted (without `override.yaml`) |
 | -- | --     | --          |
 | dev | Used by Transitive developers | Used by developers at companies that want to develop their own capabilities |
 | prod | Runs on transitiverobotics.com | Runs on a company's own domain |
